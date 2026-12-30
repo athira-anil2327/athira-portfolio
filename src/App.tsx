@@ -11,7 +11,6 @@ import Achievements from './components/Achievements';
 import LeadershipCommunity from './components/LeadershipCommunity';
 import TeachingSharing from './components/TeachingSharing';
 import CurrentlyExploring from './components/CurrentlyExploring';
-import Journey from './components/Journey';
 import Footer from './components/Footer';
 
 function App() {
@@ -55,7 +54,6 @@ function App() {
         <LeadershipCommunity />
         <TeachingSharing />
         <CurrentlyExploring />
-        <Journey />
       </main>
       <Footer />
     </div>

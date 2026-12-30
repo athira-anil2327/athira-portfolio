@@ -1,4 +1,4 @@
-import { Megaphone, CalendarCheck, Share2 } from 'lucide-react';
+import { Megaphone, CalendarCheck, Share2, Film, TreePine } from 'lucide-react';
 
 export default function LeadershipCommunity() {
   const roles = [
@@ -23,13 +23,28 @@ export default function LeadershipCommunity() {
       description: 'Contributed to technical-community initiatives, event promotion, media and student engagement. Conducted a National level hackathon "Ascend" and worked on its media control, poster development and video promotion.',
       icon: Share2,
     },
+    {
+      role: 'CO-HEAD OF FILM CLUB',
+      org: 'Drishya Film Club · Saintgits College of Engineering',
+      year: '',
+      description: 'Co-leading film-club activities, coordinating members and supporting film screenings, discussions and creative community initiatives.',
+      icon: Film,
+    },
+    {
+      role: 'BRANCH COORDINATOR',
+      org: 'Sahyadri Nature Club',
+      year: '',
+      description: 'Coordinating branch-level activities and supporting environmental awareness, nature-focused initiatives and student participation.',
+      icon: TreePine,
+    },
   ];
 
   const timeline = [
     "DESIGN TEAM MEMBER",
-    "MARKETING & MEDIA / PROMOTION LEAD",
-    "PROGRAM & EVENT COORDINATOR",
-    "MEDIA HEAD / COMMUNITY LEADERSHIP"
+    "BRANCH COORDINATOR",
+    "MARKETING & MEDIA LEAD",
+    "PROGRAM COORDINATOR",
+    "FILM CLUB CO-HEAD"
   ];
 
   return (
